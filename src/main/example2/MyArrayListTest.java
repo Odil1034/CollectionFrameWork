@@ -18,7 +18,7 @@ public class MyArrayListTest {
         fruits.remove(89);
         System.out.println(fruits);
 
-        // setting element
+        // setting element 
         fruits.set(2, "behi");
         System.out.println(fruits);
     }
